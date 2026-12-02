@@ -1,0 +1,103 @@
+{
+  "radar_system": {
+    "fc_hz": 9500000000.0,
+    "wavelength_m": 0.031557100842105265,
+    "prf_hz": 2000.0,
+    "first_blind_speed_mps": 31.557100842105264
+  },
+  "fir_vs_iir": {
+    "fir_single": {
+      "passband_fraction_above_minus3db": 0.6665
+    },
+    "fir_double": {
+      "passband_fraction_above_minus3db": 0.5425
+    },
+    "fir_triple": {
+      "passband_fraction_above_minus3db": 0.4755
+    },
+    "iir_butter4": {
+      "passband_fraction_above_minus3db": 0.8095
+    },
+    "iir_cheby1_4": {
+      "passband_fraction_above_minus3db": 0.8165
+    }
+  },
+  "staggered_pri": {
+    "stagger_ratios": [
+      25,
+      30,
+      27,
+      31
+    ],
+    "uniform_v_blind_1_mps": 31.557100842105264,
+    "staggered_v_blind_1_mps": 891.4880987894737,
+    "blind_speed_expansion_factor": 28.25,
+    "if_at_sigma_ft_0p01_db": {
+      "uniform_double_canceller": 51.09738682892217,
+      "staggered_fixed_binomial": 45.95038756993033,
+      "staggered_time_varying_vandermonde": 51.15473327443402
+    },
+    "first_five_uniform_blind_speeds_mps": [
+      31.557100842105264,
+      63.11420168421053,
+      94.6713025263158,
+      126.22840336842106,
+      157.7855042105263
+    ]
+  },
+  "improvement_factor": {
+    "sigma_ft_reference": 0.01,
+    "sigma_v_mps_at_xband_prf2k": 0.3155710084210527,
+    "if_db_at_0p01": {
+      "single_fir_exact": 27.05098819913691,
+      "single_fir_asymptotic": 27.04670258947751,
+      "single_fir_monte_carlo": 27.0479228711954,
+      "double_fir_exact": 51.09738682892217,
+      "double_fir_asymptotic": 51.083105222315204,
+      "double_fir_monte_carlo": 50.925585447245524,
+      "triple_fir_exact": 73.38857874724516,
+      "triple_fir_asymptotic": 73.35859526459609,
+      "triple_fir_monte_carlo": 73.40934874553477,
+      "optimal_4tap_eigen": 77.34574910569562,
+      "cheby1_4th_iir": 69.86821732499008
+    }
+  },
+  "mtd_bank": {
+    "m_filters": 16,
+    "sidelobe_target_db": -45.0,
+    "max_scalloping_straddle_loss_db": 1.7132995883620605
+  },
+  "cpi_scene": {
+    "targets": {
+      "T1 (Ground Region, +11.5 m/s)": {
+        "range_bin": 30,
+        "velocity_mps": 11.5,
+        "input_slowtime_scnr_db": -43.03179978065379,
+        "raw_rd_scnr_db": 5.271530290852876,
+        "post_adaptive_mti_scnr_db": 7.049155147130045,
+        "final_mtd_scnr_db": 17.628997709192483,
+        "total_scnr_gain_db": 60.660797489846274
+      },
+      "T2 (Inside Rain Storm, -9.2 m/s)": {
+        "range_bin": 68,
+        "velocity_mps": -9.2,
+        "input_slowtime_scnr_db": -39.39250315534665,
+        "raw_rd_scnr_db": 9.29512742795573,
+        "post_adaptive_mti_scnr_db": 7.723255285778251,
+        "final_mtd_scnr_db": 21.186117005608107,
+        "total_scnr_gain_db": 60.578620160954756
+      },
+      "T3 (Sea Clutter Region, +13.0 m/s)": {
+        "range_bin": 108,
+        "velocity_mps": 13.0,
+        "input_slowtime_scnr_db": -36.30646596716012,
+        "raw_rd_scnr_db": 5.626994700035356,
+        "post_adaptive_mti_scnr_db": 8.426322204897325,
+        "final_mtd_scnr_db": 20.919753587222736,
+        "total_scnr_gain_db": 57.22621955438286
+      }
+    },
+    "true_rain_velocity_mps": 5.5,
+    "estimated_rain_velocity_mps": 5.7369321583330875
+  }
+}
